@@ -66,6 +66,11 @@ yarn-error.log
 # testing
 /coverage
 
+# env (react-native-config) — .env y .env.production van al repo;
+# solo se ignoran overrides locales personales
+.env.local
+.env.*.local
+
 # Yarn
 .yarn/*
 !.yarn/patches

@@ -34,8 +34,12 @@
 		<key>NSAllowsLocalNetworking</key>
 		<true/>
 	</dict>
+	<key>NSCameraUsageDescription</key>
+	<string>WIO Driver necesita acceso a la cámara para tomar fotos de comprobantes de entrega.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>WIO Driver necesita acceso a tu galería para adjuntar fotos de comprobantes de entrega.</string>
 	<key>NSLocationWhenInUseUsageDescription</key>
-	<string></string>
+	<string>WIO Driver necesita tu ubicación para registrar el inicio y fin de los viajes.</string>
 	<key>RCTNewArchEnabled</key>
 	<true/>
 	<key>UIApplicationSceneManifest</key>
