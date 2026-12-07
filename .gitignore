@@ -71,6 +71,10 @@ yarn-error.log
 .env.local
 .env.*.local
 
+# Hot Updater
+.env.hotupdater
+.hot-updater/
+
 # Yarn
 .yarn/*
 !.yarn/patches
